@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Template Link</title>
+<style>
+@font-face { font-family: "Fraunces"; src: url("node_modules/@fontsource/fraunces/files/fraunces-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Fraunces"; src: url("node_modules/@fontsource/fraunces/files/fraunces-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "DM Sans"; src: url("node_modules/@fontsource/dm-sans/files/dm-sans-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "DM Sans"; src: url("node_modules/@fontsource/dm-sans/files/dm-sans-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+@page { size: Letter; margin: 0; }
+:root { --navy: #14324a; --sea: #3d97a6; --foam: #d6eeeb; --shell: #fcf6ec; --coral: #ec6f4f; --sun: #f5b041; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "DM Sans", sans-serif; color: var(--navy); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 8.5in; height: 11in; background: var(--shell); position: relative; overflow: hidden; display: flex; flex-direction: column; }
+.top { background: var(--navy); color: var(--shell); padding: .8in .8in .6in; display: grid; gap: .15in; }
+.kicker { font-size: 9pt; letter-spacing: .3em; text-transform: uppercase; font-weight: 700; color: var(--sun); }
+h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 40pt; line-height: 1; }
+h1 span { font-family: "Fraunces", serif; font-style: italic; font-weight: 400; color: var(--sun); }
+.top p { color: var(--foam); font-size: 12pt; line-height: 1.6; max-width: 5.6in; }
+.body { padding: .6in .8in; display: grid; gap: .35in; flex: 1; align-content: start; }
+a.btn { display: block; background: var(--coral); color: #fff; text-decoration: none; text-align: center; border-radius: 14px; padding: .28in; font-size: 20pt; font-weight: 700; }
+.url { text-align: center; font-size: 10pt; color: var(--sea); word-break: break-all; }
+ol { list-style: none; display: grid; gap: .2in; counter-reset: s; }
+li { counter-increment: s; display: grid; grid-template-columns: .45in 1fr; gap: .15in; font-size: 12pt; line-height: 1.55; align-items: start; }
+li::before { content: counter(s); width: .38in; height: .38in; border-radius: 50%; background: var(--navy); color: var(--shell); display: grid; place-items: center; font-weight: 700; font-size: 11pt; }
+.box { background: #fff; border-radius: 14px; padding: .25in .3in; display: grid; gap: .08in; font-size: 11pt; line-height: 1.55; }
+.box b { font-size: 12pt; }
+.foot { padding: .3in .8in; font-size: 9pt; color: #6b7f8c; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<section class="page">
+  <div class="top">
+    <div class="kicker">Thank you for your order</div>
+    <h1>Your <span>__PRODUCT__</span></h1>
+    <p>Click the button below to open your template in Canva. A free Canva account is all you need.</p>
+  </div>
+  <div class="body">
+    <a class="btn" href="__LINK__">Open my template in Canva</a>
+    <div class="url">__LINK__</div>
+    <ol>
+      <li><span>Click the button above and log in to Canva (or create a free account).</span></li>
+      <li><span>Click <b>"Use template for new design"</b>. A copy is saved to your own Canva account.</span></li>
+      <li><span>Click any text to change it. Drag in your own photos. Change colors from the top toolbar.</span></li>
+      <li><span>When you're done, click <b>Share → Download → PDF Print</b> to print it, or share the design link with your guests.</span></li>
+    </ol>
+    <div class="box"><b>Need help?</b>Send us a message on Etsy and we'll get back to you within 24 hours. Happy hosting!</div>
+  </div>
+  <div class="foot"><span>NESTLYHOST</span><span>For use in your own rental properties. Please do not share this link.</span></div>
+</section>
+</body>
+</html>

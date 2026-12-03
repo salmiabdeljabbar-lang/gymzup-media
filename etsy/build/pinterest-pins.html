@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Fraunces"; src: url("node_modules/@fontsource/fraunces/files/fraunces-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Fraunces"; src: url("node_modules/@fontsource/fraunces/files/fraunces-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "DM Sans"; src: url("node_modules/@fontsource/dm-sans/files/dm-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "DM Sans"; src: url("node_modules/@fontsource/dm-sans/files/dm-sans-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+:root { --navy: #14324a; --ocean: #1f6f86; --sea: #3d97a6; --foam: #d6eeeb; --shell: #fcf6ec; --coral: #ec6f4f; --sun: #f5b041; --sand: #f2dfbf; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "DM Sans", sans-serif; color: var(--navy); }
+.pin { width: 1000px; height: 1500px; position: relative; overflow: hidden; background: var(--shell); }
+.display { font-family: "Fraunces", serif; font-weight: 600; line-height: .98; letter-spacing: -.01em; }
+.it { font-family: "Fraunces", serif; font-style: italic; font-weight: 400; }
+.kicker { font-size: 26px; letter-spacing: .26em; text-transform: uppercase; font-weight: 700; color: var(--coral); }
+.pg { position: absolute; background: #fff; box-shadow: 0 30px 60px rgba(20,50,74,.28), 0 6px 14px rgba(20,50,74,.12); }
+.pg img, .shot img { width: 100%; display: block; }
+.shot { position: absolute; background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 26px 56px rgba(20,50,74,.25); }
+.frame { position: absolute; background: #3a362f; padding: 16px; box-shadow: 0 26px 56px rgba(20,50,74,.3); } .frame .mat { background: #fff; padding: 18px; } .frame img { width: 100%; display: block; }
+.cta { position: absolute; left: 70px; right: 70px; bottom: 60px; background: var(--navy); color: #fff; border-radius: 999px; text-align: center; padding: 28px; font-size: 34px; font-weight: 700; }
+.cta.coral { background: var(--coral); }
+.brand { display: none; position: absolute; left: 0; right: 0; bottom: 150px; text-align: center; font-size: 22px; letter-spacing: .3em; text-transform: uppercase; font-weight: 700; color: var(--sea); }
+ul.tips { list-style: none; display: grid; gap: 22px; }
+ul.tips li { display: grid; grid-template-columns: 64px 1fr; gap: 20px; align-items: center; font-size: 34px; font-weight: 700; }
+ul.tips li span { width: 64px; height: 64px; border-radius: 50%; background: var(--coral); color: #fff; display: grid; place-items: center; font-family: "Fraunces", serif; font-size: 32px; }
+</style>
+</head>
+<body>
+<!-- 1 spreadsheet: profit -->
+<section class="pin" id="p1" style="background:linear-gradient(170deg,#fcf6ec 0%,#f2dfbf 100%)">
+  <div style="position:absolute;left:70px;right:70px;top:90px;display:grid;gap:22px">
+    <div class="kicker">For short term rental hosts</div>
+    <div class="display" style="font-size:96px">Do you know your rental's <span class="it" style="color:var(--coral)">real profit?</span></div>
+    <div style="font-size:34px;color:#4d6575">Occupancy, ADR, RevPAR and net profit calculated for you</div>
+  </div>
+  <div class="shot" style="left:60px;right:60px;top:640px"><img src="../hcc/pdf/dashboard.png"></div>
+  <div class="brand">Host Command Center · Excel &amp; Google Sheets</div>
+  <div class="cta coral">Get the spreadsheet →</div>
+</section>
+
+<!-- 2 spreadsheet: cleaning schedule -->
+<section class="pin" id="p2" style="background:var(--navy)">
+  <div style="position:absolute;left:70px;right:70px;top:90px;display:grid;gap:22px;color:#fff">
+    <div class="kicker" style="color:var(--sun)">Host spreadsheet</div>
+    <div class="display" style="font-size:92px;color:#fff">A cleaning schedule that <span class="it" style="color:var(--sun)">builds itself</span></div>
+    <div style="font-size:32px;color:var(--foam)">Same-day turnovers flagged automatically from your bookings</div>
+  </div>
+  <div class="shot" style="left:60px;right:60px;top:640px"><img src="../hcc/pdf/cleaning.png"></div>
+  <div class="brand" style="color:var(--foam)">Host Command Center 2027</div>
+  <div class="cta coral">See all 10 tabs →</div>
+</section>
+
+<!-- 3 coastal: cover -->
+<section class="pin" id="p3" style="background:linear-gradient(170deg,#f7c99b 0%,#fcf6ec 60%)">
+  <div style="position:absolute;left:70px;right:70px;top:90px;display:grid;gap:18px;text-align:center">
+    <div class="kicker">Editable in Canva</div>
+    <div class="display" style="font-size:90px">The beach house welcome book <span class="it" style="color:var(--coral)">guests remember</span></div>
+  </div>
+  <div class="pg" style="width:600px;left:200px;top:500px;transform:rotate(-3deg)"><img src="out/coastal/hi/page-1.png"></div>
+  <div class="brand">Coastal Welcome Book · 12 illustrated pages</div>
+  <div class="cta">Shop the template →</div>
+</section>
+
+<!-- 4 coastal: tips -->
+<section class="pin" id="p4">
+  <div style="position:absolute;left:70px;right:70px;top:90px;display:grid;gap:22px">
+    <div class="kicker">Host tips</div>
+    <div class="display" style="font-size:84px">7 things every guest guide needs</div>
+  </div>
+  <ul class="tips" style="position:absolute;left:70px;top:420px;width:520px">
+    <li><span>1</span>Wi-Fi &amp; door code</li><li><span>2</span>Check-in &amp; check-out</li><li><span>3</span>House rules</li>
+    <li><span>4</span>How things work</li><li><span>5</span>Local map</li><li><span>6</span>Emergency info</li><li><span>7</span>Review QR code</li>
+  </ul>
+  <div class="pg" style="width:400px;left:560px;top:430px;transform:rotate(4deg)"><img src="out/coastal/hi/page-6.png"></div>
+  <div class="pg" style="width:360px;left:600px;top:860px;transform:rotate(-3deg)"><img src="out/coastal/hi/page-3.png"></div>
+  <div class="brand">Coastal Welcome Book template</div>
+  <div class="cta coral">Get all 7 in one template →</div>
+</section>
+
+<!-- 5 signs: frames -->
+<section class="pin" id="p5" style="background:var(--sand)">
+  <div style="position:absolute;left:70px;right:70px;top:90px;display:grid;gap:18px;text-align:center">
+    <div class="kicker">8 editable host signs</div>
+    <div class="display" style="font-size:90px">Answer guest questions <span class="it" style="color:var(--coral)">before they ask</span></div>
+  </div>
+  <div class="frame" style="width:400px;left:90px;top:560px;transform:rotate(-3deg)"><div class="mat"><img src="out/signs/pages/page-2.png"></div></div>
+  <div class="frame" style="width:400px;left:510px;top:620px;transform:rotate(3deg)"><div class="mat"><img src="out/signs/pages/page-4.png"></div></div>
+  <div class="brand">Wi-Fi · House rules · Check-out · and more</div>
+  <div class="cta">Shop the signs →</div>
+</section>
+
+<!-- 6 signs: wifi -->
+<section class="pin" id="p6" style="background:var(--shell)">
+  <div style="position:absolute;left:70px;right:70px;top:90px;display:grid;gap:18px">
+    <div class="kicker">Rental host must-have</div>
+    <div class="display" style="font-size:96px">Stop the <span class="it" style="color:var(--coral)">"what's the Wi-Fi?"</span> texts</div>
+  </div>
+  <div class="frame" style="width:560px;left:220px;top:540px"><div class="mat"><img src="out/signs/pages/page-2.png"></div></div>
+  <div class="brand">Editable Wi-Fi sign with QR code spot</div>
+  <div class="cta coral">Get the sign bundle →</div>
+</section>
+
+<!-- 7 cleaning -->
+<section class="pin" id="p7">
+  <div style="position:absolute;left:70px;right:70px;top:90px;display:grid;gap:18px">
+    <div class="kicker">Turnover checklist</div>
+    <div class="display" style="font-size:92px">Five-star cleans, <span class="it" style="color:var(--coral)">every single stay</span></div>
+    <div style="font-size:32px;color:#4d6575">95+ tasks, room by room, ready to hand to any cleaner</div>
+  </div>
+  <div class="pg" style="width:470px;left:70px;top:600px;transform:rotate(-4deg)"><img src="out/cleaning/pages/page-3.png"></div>
+  <div class="pg" style="width:470px;left:460px;top:650px;transform:rotate(4deg)"><img src="out/cleaning/pages/page-4.png"></div>
+  <div class="brand">Printable cleaning checklist</div>
+  <div class="cta">Shop the checklist →</div>
+</section>
+
+<!-- 8 cleaning tips -->
+<section class="pin" id="p8" style="background:var(--navy)">
+  <div style="position:absolute;left:70px;right:70px;top:90px;display:grid;gap:18px;color:#fff">
+    <div class="kicker" style="color:var(--sun)">Host tips</div>
+    <div class="display" style="font-size:84px;color:#fff">5 spots cleaners always miss</div>
+  </div>
+  <ul class="tips" style="position:absolute;left:70px;top:420px;width:860px;color:#fff">
+    <li><span>1</span>Hair on pillows &amp; sinks</li><li><span>2</span>Inside the microwave</li><li><span>3</span>Under the beds</li>
+    <li><span>4</span>Remotes &amp; light switches</li><li><span>5</span>Coffee maker leftovers</li>
+  </ul>
+  <div class="pg" style="width:420px;left:520px;top:900px;transform:rotate(5deg)"><img src="out/cleaning/pages/page-1.png"></div>
+  <div class="brand" style="color:var(--foam);text-align:left;left:70px">Turnover cleaning checklist</div>
+  <div class="cta coral">Never miss a spot →</div>
+</section>
+
+<!-- 9 bundle -->
+<section class="pin" id="p9" style="background:linear-gradient(170deg,#f7c99b 0%,#fcf6ec 60%)">
+  <div style="position:absolute;left:70px;right:70px;top:90px;display:grid;gap:18px;text-align:center">
+    <div class="kicker">4 tools · 1 bundle</div>
+    <div class="display" style="font-size:96px">Everything to run a <span class="it" style="color:var(--coral)">five-star rental</span></div>
+  </div>
+  <div class="shot" style="left:60px;width:520px;top:560px"><img src="../hcc/pdf/dashboard.png"></div>
+  <div class="pg" style="width:380px;left:560px;top:520px;transform:rotate(5deg)"><img src="out/coastal/hi/page-1.png"></div>
+  <div class="frame" style="width:300px;left:150px;top:900px;transform:rotate(-4deg)"><div class="mat"><img src="out/signs/pages/page-2.png"></div></div>
+  <div class="brand">Spreadsheet · Welcome book · Signs · Checklist</div>
+  <div class="cta coral">Get the host bundle →</div>
+</section>
+
+<!-- 10 bundle: new host -->
+<section class="pin" id="p10" style="background:var(--navy)">
+  <div style="position:absolute;left:70px;right:70px;top:90px;display:grid;gap:18px;color:#fff">
+    <div class="kicker" style="color:var(--sun)">New to hosting?</div>
+    <div class="display" style="font-size:90px;color:#fff">Your host <span class="it" style="color:var(--sun)">starter kit</span> for 2027</div>
+  </div>
+  <ul class="tips" style="position:absolute;left:70px;top:460px;width:860px;color:#fff">
+    <li><span>1</span>Track profit &amp; occupancy</li><li><span>2</span>Welcome guests in style</li><li><span>3</span>Label everything with signs</li><li><span>4</span>Clean like a pro</li>
+  </ul>
+  <div class="pg" style="width:400px;left:540px;top:900px;transform:rotate(-5deg)"><img src="out/coastal/hi/page-3.png"></div>
+  <div class="brand" style="color:var(--foam);text-align:left;left:70px">Host Business Bundle</div>
+  <div class="cta coral">See the bundle →</div>
+</section>
+</body>
+</html>

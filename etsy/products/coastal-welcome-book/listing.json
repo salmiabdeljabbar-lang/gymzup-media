@@ -5,7 +5,7 @@
   "quantity": 999,
   "who_made": "i_did",
   "when_made": "made_to_order",
-  "taxonomy_id": null,
+  "taxonomy_id": 1874,
   "type": "download",
   "is_supply": false,
   "tags": [

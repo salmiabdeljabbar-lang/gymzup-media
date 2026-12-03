@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Template Links</title>
+<style>
+@font-face { font-family: "Fraunces"; src: url("node_modules/@fontsource/fraunces/files/fraunces-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Fraunces"; src: url("node_modules/@fontsource/fraunces/files/fraunces-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "DM Sans"; src: url("node_modules/@fontsource/dm-sans/files/dm-sans-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "DM Sans"; src: url("node_modules/@fontsource/dm-sans/files/dm-sans-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+@page { size: Letter; margin: 0; }
+:root { --navy: #14324a; --sea: #3d97a6; --foam: #d6eeeb; --shell: #fcf6ec; --coral: #ec6f4f; --sun: #f5b041; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "DM Sans", sans-serif; color: var(--navy); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 8.5in; height: 11in; background: var(--shell); display: flex; flex-direction: column; }
+.top { background: var(--navy); color: var(--shell); padding: .7in .8in .5in; display: grid; gap: .14in; }
+.kicker { font-size: 9pt; letter-spacing: .3em; text-transform: uppercase; font-weight: 700; color: var(--sun); }
+h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 36pt; line-height: 1; }
+h1 span { font-style: italic; font-weight: 400; color: var(--sun); }
+.top p { color: var(--foam); font-size: 11.5pt; line-height: 1.6; }
+.body { padding: .45in .8in; display: grid; gap: .22in; flex: 1; align-content: start; }
+.item { background: #fff; border-radius: 14px; padding: .22in .26in; display: grid; gap: .1in; }
+.item h2 { font-family: "Fraunces", serif; font-weight: 600; font-size: 16pt; }
+.item p { font-size: 10.5pt; color: #4d6575; line-height: 1.5; }
+a.btn { display: block; background: var(--coral); color: #fff; text-decoration: none; text-align: center; border-radius: 10px; padding: .14in; font-size: 13pt; font-weight: 700; }
+.url { font-size: 9pt; color: var(--sea); text-align: center; word-break: break-all; }
+.how { font-size: 10.5pt; line-height: 1.6; color: #4d6575; }
+.foot { padding: .3in .8in; font-size: 9pt; color: #6b7f8c; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<section class="page">
+  <div class="top">
+    <div class="kicker">Thank you for your order</div>
+    <h1>Your <span>Host Business Bundle</span></h1>
+    <p>Here is everything in your bundle. Canva templates open with a free Canva account. The PDFs and spreadsheet are in your Etsy download.</p>
+  </div>
+  <div class="body">
+    <div class="item"><h2>Coastal Welcome Book</h2><p>Editable in Canva. Print-ready PDFs are also in the ZIP file.</p>
+      <a class="btn" href="__LINK1__">Open in Canva</a><div class="url">__LINK1__</div></div>
+    <div class="item"><h2>Host Signs (8 signs)</h2><p>Editable in Canva. Print-ready PDFs are also in the ZIP file.</p>
+      <a class="btn" href="__LINK2__">Open in Canva</a><div class="url">__LINK2__</div></div>
+    <div class="item"><h2>Host Command Center 2027</h2><p>The .xlsx file in your download. Open it in Excel, or upload it to Google Drive and open with Google Sheets.</p></div>
+    <div class="item"><h2>Turnover Cleaning Checklist</h2><p>Print-ready PDFs (US Letter and A4) in the ZIP file.</p></div>
+    <p class="how"><b>Using a Canva template:</b> click the button, log in to Canva, then click "Use template". A copy is saved to your account. Click any text to edit it, and download as PDF Print when you're done.</p>
+  </div>
+  <div class="foot"><span>NESTLYHOST · Need help? Message us on Etsy.</span><span>Please do not share these links.</span></div>
+</section>
+</body>
+</html>

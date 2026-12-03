@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Fraunces"; src: url("node_modules/@fontsource/fraunces/files/fraunces-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Fraunces"; src: url("node_modules/@fontsource/fraunces/files/fraunces-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "DM Sans"; src: url("node_modules/@fontsource/dm-sans/files/dm-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "DM Sans"; src: url("node_modules/@fontsource/dm-sans/files/dm-sans-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+:root { --navy: #14324a; --ocean: #1f6f86; --sea: #3d97a6; --foam: #d6eeeb; --sand: #f2dfbf; --shell: #fcf6ec; --coral: #ec6f4f; --sun: #f5b041; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "DM Sans", sans-serif; color: var(--navy); }
+.img { width: 2000px; height: 1500px; position: relative; overflow: hidden; background: var(--shell); }
+.display { font-family: "Fraunces", serif; font-weight: 600; line-height: .95; letter-spacing: -.01em; }
+.it { font-family: "Fraunces", serif; font-style: italic; font-weight: 400; }
+.kicker { font-size: 28px; letter-spacing: .28em; text-transform: uppercase; font-weight: 700; color: var(--coral); }
+.pg { position: absolute; background: #fff; box-shadow: 0 34px 70px rgba(20,50,74,.28), 0 6px 14px rgba(20,50,74,.12); }
+.pg img { width: 100%; display: block; }
+.pill { display: inline-flex; align-items: center; gap: 12px; border-radius: 999px; padding: 14px 30px; font-size: 30px; font-weight: 700; background: #fff; box-shadow: 0 6px 18px rgba(20,50,74,.12); }
+.dot { width: 16px; height: 16px; border-radius: 50%; }
+ul.feat { list-style: none; display: grid; gap: 22px; }
+ul.feat li { display: flex; gap: 20px; align-items: center; font-size: 34px; }
+ul.feat li::before { content: ""; width: 18px; height: 18px; border-radius: 50%; background: var(--coral); flex: none; }
+.phone { position: absolute; background: #0e1d29; border-radius: 56px; padding: 18px; box-shadow: 0 40px 80px rgba(20,50,74,.35); }
+.phone .scr { border-radius: 40px; overflow: hidden; background: #fff; }
+.phone img { width: 100%; display: block; }
+</style>
+</head>
+<body>
+<!-- 1 THUMBNAIL -->
+<section class="img" id="c1" style="background:linear-gradient(160deg,#f7c99b 0%,#fcf6ec 60%)">
+  <div style="position:absolute;left:110px;top:230px;width:760px;display:grid;gap:34px">
+    <div class="kicker">Editable · Canva</div>
+    <div class="display" style="font-size:140px">Coastal<br>Welcome<br>Book</div>
+    <div class="it" style="font-size:52px;color:var(--ocean)">illustrated guest guide for beach rentals</div>
+    <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:10px">
+      <span class="pill"><i class="dot" style="background:var(--coral)"></i>12 pages</span>
+      <span class="pill"><i class="dot" style="background:var(--sea)"></i>Neighborhood map</span>
+    </div>
+  </div>
+  <div class="pg" style="width:600px;left:1330px;top:150px;transform:rotate(7deg)"><img src="out/coastal/hi/page-3.png"></div>
+  <div class="pg" style="width:620px;left:1130px;top:230px;transform:rotate(1deg)"><img src="out/coastal/hi/page-6.png"></div>
+  <div class="pg" style="width:640px;left:880px;top:330px;transform:rotate(-6deg)"><img src="out/coastal/hi/page-1.png"></div>
+</section>
+
+<!-- 2 SPREAD -->
+<section class="img" id="c2" style="background:var(--navy)">
+  <div style="position:absolute;left:0;right:0;top:90px;text-align:center;display:grid;gap:14px;color:#fff">
+    <div class="kicker" style="color:var(--sun)">Not another beige template</div>
+    <div class="display" style="font-size:100px;color:#fff">A guide your guests <span class="it" style="color:var(--sun)">remember</span></div>
+  </div>
+  <div class="pg" style="width:760px;left:220px;top:360px"><img src="out/coastal/hi/page-1.png"></div>
+  <div class="pg" style="width:760px;left:1020px;top:360px"><img src="out/coastal/hi/page-2.png"></div>
+</section>
+
+<!-- 3 ALL PAGES -->
+<section class="img" id="c3">
+  <div style="position:absolute;left:110px;top:100px;display:grid;gap:14px">
+    <div class="kicker">What's inside</div>
+    <div class="display" style="font-size:96px">12 beautifully illustrated pages</div>
+  </div>
+  <div style="position:absolute;left:110px;right:110px;top:330px;display:grid;grid-template-columns:repeat(6,1fr);gap:28px">
+    ${GRID}
+  </div>
+</section>
+
+<!-- 4 FEATURES -->
+<section class="img" id="c4" style="background:linear-gradient(160deg,#fcf6ec 0%,#d6eeeb 100%)">
+  <div style="position:absolute;left:110px;top:200px;width:820px;display:grid;gap:44px">
+    <div class="kicker">Made for beach houses</div>
+    <div class="display" style="font-size:96px">Every detail, <span class="it" style="color:var(--coral)">covered</span></div>
+    <ul class="feat">
+      <li>Check-in, Wi-Fi &amp; door code at a glance</li>
+      <li>Illustrated neighborhood map with pins</li>
+      <li>Beach essentials &amp; tide times page</li>
+      <li>House rules, how-tos &amp; emergency info</li>
+      <li>Check-out list &amp; review QR code</li>
+      <li>US Letter + A4, print or share digitally</li>
+    </ul>
+  </div>
+  <div class="pg" style="width:600px;left:1290px;top:170px;transform:rotate(4deg)"><img src="out/coastal/hi/page-9.png"></div>
+  <div class="pg" style="width:600px;left:1060px;top:420px;transform:rotate(-4deg)"><img src="out/coastal/hi/page-12.png"></div>
+</section>
+<script>
+const s = document.getElementById("c3");
+s.innerHTML = s.innerHTML.replace("${GRID}", Array.from({ length: 12 }, (_, i) => `<div class="pg" style="position:relative"><img src="out/coastal/hi/page-${i + 1}.png"></div>`).join(""));
+</script>
+</body>
+</html>

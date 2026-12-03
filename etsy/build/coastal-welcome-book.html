@@ -43,24 +43,24 @@ b, strong { color: var(--ink); font-weight: 700; }
 .tile .ic { color: var(--coral); } .tile.navy .ic { color: var(--sun); } .tile.coral .ic { color: #fff; }
 .lbl { font-size: 7.5pt; letter-spacing: .22em; text-transform: uppercase; font-weight: 700; color: var(--sea); }
 .val { font-family: "Fraunces", serif; font-size: 22pt; font-weight: 600; line-height: 1.05; color: var(--ink); }
-.rules { display: grid; grid-template-columns: 1fr 1fr; gap: .14in .3in; }
-.rule { display: grid; grid-template-columns: .55in 1fr; gap: .08in; align-items: start; padding-bottom: .14in; border-bottom: 1.5px dotted var(--foam); }
-.rule .n { font-family: "Fraunces", serif; font-size: 30pt; font-weight: 600; color: var(--coral); line-height: .9; }
-.rule h4 { font-size: 11pt; color: var(--ink); margin-bottom: 2px; }
-.rule p { font-size: 9.5pt; line-height: 1.45; }
-.how { display: grid; grid-template-columns: .6in 1fr; gap: .14in; align-items: start; }
-.how .ib { width: .6in; height: .6in; border-radius: 50%; background: var(--foam); display: grid; place-items: center; color: var(--navy); }
-.how .ib .ic { width: .32in; height: .32in; }
-.how h4 { font-size: 11.5pt; margin-bottom: 2px; }
-.place { display: grid; grid-template-columns: .38in 1fr auto; gap: .14in; align-items: start; padding: .12in 0; border-bottom: 1.5px dotted var(--foam); }
-.pin { width: .34in; height: .34in; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--coral); display: grid; place-items: center; }
+.rules { display: grid; grid-template-columns: 1fr 1fr; gap: .3in .35in; }
+.rule { display: grid; grid-template-columns: .7in 1fr; gap: .1in; align-items: start; padding-bottom: .28in; border-bottom: 1.5px dotted var(--foam); }
+.rule .n { font-family: "Fraunces", serif; font-size: 40pt; font-weight: 600; color: var(--coral); line-height: .9; }
+.rule h4 { font-size: 13.5pt; color: var(--ink); margin-bottom: 2px; }
+.rule p { font-size: 11pt; line-height: 1.5; }
+.how { display: grid; grid-template-columns: .75in 1fr; gap: .18in; align-items: start; }
+.how .ib { width: .75in; height: .75in; border-radius: 50%; background: var(--foam); display: grid; place-items: center; color: var(--navy); }
+.how .ib .ic { width: .4in; height: .4in; }
+.how h4 { font-size: 13.5pt; margin-bottom: 4px; } .how p { font-size: 11pt; }
+.place { display: grid; grid-template-columns: .5in 1fr auto; gap: .18in; align-items: start; padding: .22in 0; border-bottom: 1.5px dotted var(--foam); }
+.pin { width: .42in; height: .42in; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--coral); display: grid; place-items: center; }
 .pin span { transform: rotate(45deg); color: #fff; font-weight: 700; font-size: 9pt; }
-.place h4 { font-family: "Fraunces", serif; font-size: 15pt; font-weight: 600; line-height: 1.1; }
-.place p { font-size: 9.5pt; line-height: 1.45; }
+.place h4 { font-family: "Fraunces", serif; font-size: 18pt; font-weight: 600; line-height: 1.1; }
+.place p { font-size: 11pt; line-height: 1.5; }
 .place .tag { font-size: 7.5pt; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; color: var(--sea); white-space: nowrap; padding-top: .05in; }
 .photo { background: repeating-linear-gradient(135deg, var(--sand) 0 10px, #f6e8cf 10px 20px); border: 1.5px dashed #d9c39c; display: grid; place-items: center; font-size: 7.5pt; letter-spacing: .2em; text-transform: uppercase; color: #a48a5f; font-weight: 700; text-align: center; }
 .arch { border-radius: 2in 2in 14px 14px; }
-ul.ck { list-style: none; display: grid; gap: .13in; }
+ul.ck { list-style: none; display: grid; gap: .2in; }
 ul.ck li { display: grid; grid-template-columns: .42in 1fr; align-items: center; font-size: 11.5pt; color: var(--ink); }
 ul.ck li::before { content: ""; width: .24in; height: .24in; border-radius: 50%; border: 2px solid var(--coral); }
 .note { background: var(--navy); color: var(--shell); border-radius: 16px; padding: .22in .26in; display: flex; gap: .2in; align-items: center; }
@@ -153,6 +153,18 @@ const coverScene = `<svg viewBox="0 0 816 720" preserveAspectRatio="xMidYMid sli
   <rect width="816" height="720" filter="url(#grain)" opacity=".5"/>
 </svg>`;
 
+/* bottom beach vignette (816 x 250) */
+const beachVignette = `<svg viewBox="0 0 816 250" preserveAspectRatio="xMidYMax slice" style="width:100%;height:100%;display:block">
+  <rect width="816" height="250" fill="#fcf6ec"/>
+  ${sun(640, 120, 70, "#fcf6ec")}
+  <path d="${wave(120, 6, 110, 0, 816, 250)}" fill="#3d97a6"/><path d="${foam(128, 5, 110)}" stroke="#a9d8d2" stroke-width="2" fill="none"/>
+  <path d="${wave(150, 7, 140, 1, 816, 250)}" fill="#1f6f86"/>
+  <path d="M0 190 C 220 165 520 195 816 172 L816 250 L0 250 Z" fill="#f2dfbf"/>
+  <g transform="translate(200 120)"><path d="M0 0 L-70 50 L70 50 Z" fill="#ec6f4f" stroke="#14324a" stroke-width="3" stroke-linejoin="round"/><path d="M-70 50 Q-47 40 -23 50 Q0 40 23 50 Q47 40 70 50" fill="#fcf6ec" stroke="#14324a" stroke-width="3"/><line x1="0" y1="0" x2="10" y2="110" stroke="#14324a" stroke-width="4"/></g>
+  <g transform="translate(300 175)" stroke="#14324a" stroke-width="3" fill="none" stroke-linecap="round"><path d="M0 0 L40 -30 M10 0 L60 0 L70 -40" /><path d="M14 -10 L64 -10" stroke="#f5b041" stroke-width="8"/></g>
+  ${palm(740, 250, .8, -1)}${grass(90, 215, .8)}${grass(520, 205, .7)}
+  <rect width="816" height="250" filter="url(#grain)" opacity=".5"/>
+</svg>`;
 /* header band scene (816 x 125) */
 const bandScene = (variant = 0) => `<svg viewBox="0 0 816 125" preserveAspectRatio="none">
   <rect width="816" height="125" fill="url(#sky2)"/>
@@ -210,7 +222,7 @@ pages.push(`<section class="page" style="background:var(--navy)">
     </div></div></section>`);
 
 // 2 hello
-pages.push(P(2, "Hello & welcome", "Make yourself<br>at home", `
+pages.push(P(2, "Hello & welcome", "Make yourself at home", `
   <div style="display:grid;grid-template-columns:2.6in 1fr;gap:.4in;align-items:start;margin-top:.15in">
     <div class="photo arch" style="height:3.3in">Add host photo</div>
     <div style="display:grid;gap:.14in">
@@ -257,7 +269,7 @@ pages.push(P(4, "A few simple things", "House rules", `
 // 5 how things work
 const how = [["tv", "Smart TV", "Use the white remote. Streaming apps are logged in, please log out of your own accounts."], ["coffee", "Coffee", "Pour-over and a French press are in the top drawer. Local beans in the jar."], ["snow", "Air conditioning", "Remote on the bedroom wall. Please switch it off when the doors are open."], ["flame", "Fire pit", "Propane valve on the side. Never leave it burning unattended."], ["washer", "Laundry", "Washer and dryer in the garage. Detergent on the shelf above."], ["tub", "Outdoor shower", "Hot water takes 30 seconds. Turn the handle fully off after use."]];
 pages.push(P(5, "A quick how-to", "How things work", `
-  <div class="grid2" style="gap:.28in .35in;margin-top:.15in">${how.map(([k, h, p]) => `<div class="how"><div class="ib">${ic(k)}</div><div><h4>${h}</h4><p>${p}</p></div></div>`).join("")}</div>
+  <div class="grid2" style="gap:.55in .4in;margin-top:.25in">${how.map(([k, h, p]) => `<div class="how"><div class="ib">${ic(k)}</div><div><h4>${h}</h4><p>${p}</p></div></div>`).join("")}</div>
   <div class="note" style="margin-top:auto">${ic("wave")}<p><b style="color:var(--shell)">Something not working?</b> Text us a photo and we'll walk you through it or send someone over.</p></div>`, 1));
 
 // 6 map
@@ -335,7 +347,8 @@ pages.push(P(11, "Before you go", "Check-out", `
     <div><div class="display" style="font-size:24pt;margin-bottom:.2in">By <span class="it" style="color:var(--coral)">10:00 AM</span>, please:</div>
     <ul class="ck">${["Start the dishwasher", "Take trash to the bins by the gate", "Leave used towels in the tub", "Return beach gear to the garage", "Turn off AC, lights and fire pit", "Close and lock all windows", "Lock the door, the code resets itself"].map(x => `<li>${x}</li>`).join("")}</ul></div>
     <div class="tile sand" style="padding:.3in .26in;gap:.12in">${ic("shell")}<div class="display" style="font-size:18pt">No need to strip the beds</div><p>Our cleaning crew takes care of the linens. Just leave the place as you would a friend's.</p></div>
-  </div>`, 1));
+  </div>
+  <div style="margin:auto -.7in -.75in;height:2.6in">${beachVignette}</div>`, 1));
 
 // 12 thank you
 const sunset = `<svg viewBox="0 0 816 520" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%;display:block">
